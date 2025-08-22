@@ -11,7 +11,7 @@ After cloning:
 >	Start working on your work.
 >	after you have completed your todays task open gitbash leading to your same folder.
 >	write 'git add .' for staging then ' git commit -m "write a message." ' to save the updates.
->	type 'git push -u your_name' to send it to GitHub repositary.
+>	type 'git push ait your_name' to send it to GitHub repositary.
 
 
-Finnaly afte every task finishes. I(ajit) will merge the branches.
+Finally after every task finishes. I(ajit) will merge the branches.
