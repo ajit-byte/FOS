@@ -1,0 +1,17 @@
+Clone repository in your device:
+
+>	1st accept ajits GitHub collab request.
+>	2nd make a folder in the desktop of your choosing.
+>	3rd open git bash and type "cd .." which will show at which folder you are in.
+>	4th make sure in the gitbash that you are directed to the new folder you created.
+>	Type 'git init' and press enter, then type 'git pull https://github.com/ajit-byte/FOS.git' to download the 	files from the GitHub. You can later use the same codeline to keep your files updated.
+
+After cloning:
+
+>	Start working on your work.
+>	after you have completed your todays task open gitbash leading to your same folder.
+>	write 'git add .' for staging then ' git commit -m "write a message." ' to save the updates.
+>	type 'git push -u your_name' to send it to GitHub repositary.
+
+
+Finnaly afte every task finishes. I(ajit) will merge the branches.
